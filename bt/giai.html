@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Đăng ký Thành viên</h2>
+    <form action="">
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tbody>
+                <tr>
+                    <td>
+                        <label for="hoten">Họ tên:</label>
+                    </td>
+                    <td>
+                        <input type="text" name="Ho_ten" id="hoten" placeholder="Vui lòng nhập Họ tên">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="matkhau">Mật khẩu:</label>
+                    </td>
+                    <td>
+                        <input type="password" name="Mat_khau" id="matkhau" placeholder="Vui lòng nhập Mật khẩu">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">Giới tính:</label>
+                    </td>
+                    <td>
+                        <input type="radio" name="Gioi_tinh" id="nam" value="Nam">
+                        <label for="nam">Nam</label>
+                        <input type="radio" name="Gioi_tinh" id="nu" value="Nu">
+                        <label for="nu">Nữ</label>
+                        <input type="radio" name="Gioi_tinh" id="khac" value="khong_cong_co">
+                        <label for="khac">Không công bố</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">Sở thích:</label>
+                    </td>
+                    <td>
+                        <input type="checkbox" name="So_thich" id="xemphim" value="Xem_phim">
+                        <label for="xemphim">Xem phim</label>
+                        <br>
+                        <input type="checkbox" name="So_thich" id="docsach" value="Doc_sach">
+                        <label for="docsach">Đọc sách</label>
+                        <br><input type="checkbox" name="So_thich" id="nghenhac" value="Nghe_nhac">
+                        <label for="nghenhac">Nghe nhạc</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="tuoi">Tuổi:</label>
+                    </td>
+                    <td>
+                        <input type="text" name="Tuoi" id="tuoi" value="15">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="tukhoa">Từ khóa tìm kiếm:</label>
+                    </td>
+                    <td>
+                        <input type="text" name="Tu_khoa_tim_kiem" id="tukhoa" value="tu khoa">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="gioithieubanthan">Giới thiệu bản thân:</label>
+                    </td>
+                    <td>
+                         <textarea name="Gioi_thieu_ban_than" id="gioithieubanthan">Xin chào, tôi tên Cường...</textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="email">Email có thể liên hệ:</label>
+                    </td>
+                    <td>
+                        <input type="email" name="Email" id="email">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="diachiweb">Địa chỉ web của bạn:</label>
+                    </td>
+                    <td>
+                         <input type="text" name="Dia_chi_web" id="diachiweb">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="sdt">Số điện thoại:</label>
+                    </td>
+                    <td>
+                         <input type="text" name="sdt" id="sdt">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="">Các loại chọn thời gian:</label>
+                    </td>
+                    <td>
+                        <h4>Ngày tháng</h4>
+                        <label for="chonngay">Chọn ngày:</label>
+                        <input type="date" name="Ngay" id="chonngay">
+                        <br>
+                        <label for="chonthang">Chọn tháng:</label>
+                        <input type="month" name="thang" id="chonthang">
+                        <br>
+                        <label for="chontuan">Chọn tuần:</label>
+                        <input type="week" name="tuan" id="chontuan">
+                        <h4>Giờ</h4>
+                        <label for="chongio">Chọn giờ</label>
+                        <input type="time" name="gio" id="chongio">
+                        <br>
+                        <label for="choncangaygio">Chọn cả Ngày - Giờ:</label>
+                        <input type="datetime-local" name="Ngay_gio" id="choncangaygio">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="mau">Màu yêu thích:</label>
+                    </td>
+                    <td>
+                        <input type="color" name="Mau" id="mau">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="tp">Bạn đang sinh sống ở TP/Tỉnh nào?</label>
+                    </td>
+                    <td>
+                        <input type="text" name="noi_song" id="tp">
+                    </td>
+                </tr>
+            </tbody>
+        </table>      
+    </form>
+</body>
+</html>
